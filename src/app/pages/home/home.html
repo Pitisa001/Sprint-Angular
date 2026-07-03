@@ -1,0 +1,65 @@
+@if (!menuAberto) {
+<div class="menu-btn-open" (click)="toggleMenu()">
+  &#9776;
+</div>
+}
+
+@if (menuAberto) {
+<div class="overlay" (click)="fecharMenu()"></div>
+}
+
+<nav class="sidebar" [class.open]="menuAberto">
+
+  <div class="sidebar-header">
+    <div class="menu-btn-close" (click)="toggleMenu()">
+      &#9776;
+    </div>
+    <img src="ford.png" alt="Ford Logo" class="fordlogo">
+  </div>
+
+  <div class="nav-links">
+    <a routerLink="/home" (click)="fecharMenu()" class="menu-link">
+      <span class="icon">🏠</span> Home
+    </a>
+
+    <a routerLink="/dashboard" (click)="fecharMenu()" class="menu-link">
+      <span class="icon">📊</span> Dashboard
+    </a>
+  </div>
+
+</nav>
+
+
+
+<div class="container">
+
+  <header>
+
+    <button (click)="logout()">
+      Logout
+    </button>
+
+  </header>
+
+  <main>
+
+    <div class="fundo-com-imagem"><img src="ranger.png" alt=""></div>
+
+    <div class="card">
+
+      <h1>Bem-vindo ao Sistema!</h1>
+
+      <p>
+        Você acessou o portal com sucesso.
+      </p>
+
+    </div>
+
+
+    <a routerLink="/dashboard" class="dashboard-btn">
+      Acessar Dashboard
+    </a>
+
+  </main>
+
+</div>

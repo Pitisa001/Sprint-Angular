@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  width: 90vw;
+  height: 90vh;
+  justify-content: space-between;
+}
+
+
+
+.image-side {
+  width: 50%;
+  height: 50%;
+}
+
+.image-side img {
+  width: 100%;
+  height: 100%;
+  margin: 140px;
+}
+
+
+
+.login-side {
+  width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 450px;
+}
+
+.logo {
+  width: 150px;
+  display: block;
+  margin: 0 auto 30px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 42px;
+  color: darkblue;
+}
+
+.login-box p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  height: 55px;
+
+  border: 1px solid #d8d8d8;
+  border-radius: 10px;
+
+  padding: 0 15px;
+
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  height: 55px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #003399;
+  color: white;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background: #002b80;
+}
+
+.erro {
+  margin-top: 20px;
+  color: red;
+  text-align: center;
+}

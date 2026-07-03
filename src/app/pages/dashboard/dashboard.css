@@ -1,0 +1,240 @@
+.dashboard-container {
+  padding: 20px 40px;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  
+  /* Ativa o modo flexível vertical na página inteira */
+  display: flex;
+  flex-direction: column;
+  /* Calcula a altura da tela descontando a barra azul do seu topo (ajuste os 80px se necessário) */
+  min-height: calc(100vh - 80px); 
+  box-sizing: border-box;
+}
+
+.dashboard-title {
+  text-align: center;
+  color: #003478;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+/* Alinhamento dos 4 cards superiores */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card-box {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #fff;
+  min-height: 100px;
+}
+
+.card-box label {
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.card-box select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+.data-card .card-label {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.data-card .card-value {
+  color: #0056b3;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.data-card .card-unit {
+  color: #999;
+  font-size: 11px;
+}
+
+/* MODIFICADO: Área da Imagem expande e centraliza o carro no meio certinho */
+.vehicle-display {
+  display: flex;
+  justify-content: center; /* Centraliza o carro horizontalmente */
+  align-items: center;     /* Centraliza o carro verticalmente no espaço vazio */
+  flex: 1;                 /* Faz este bloco crescer e empurrar a tabela para baixo */
+  padding: 30px 0;         /* Evita que o carro cole nos cards ou na tabela */
+}
+
+.vehicle-image {
+  max-height: 280px;       /* Define um tamanho limite excelente para o carro */
+  width: auto;
+  object-fit: contain;
+}
+
+/* Estrutura da Tabela posicionada no rodapé */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: auto;        /* Garante o encaixe perfeito no fundo */
+  padding-bottom: 10px;    /* Margem de segurança para não colar na borda do navegador */
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dashboard-table th {
+  background-color: #003478;
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.dashboard-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+/* Campo de busca por VIN interno da tabela */
+.vin-search-input {
+  width: 90%;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+}
+
+.vin-search-input:focus {
+  border-color: #003478;
+}
+
+/* Estilização das tags de status */
+.status-on {
+  color: green;
+  font-weight: bold;
+}
+
+.status-off {
+  color: red;
+  font-weight: bold;
+}
+
+/* =========================================
+   ESTILOS DO MENU LATERAL (PADRÃO IMAGEM)
+   ========================================= */
+
+/* Fundo Escuro ao abrir o menu */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 998;
+}
+
+/* Botão de abrir (Fora do menu) */
+.menu-btn-open {
+  position: fixed;
+  top: 15px;
+  left: 20px;
+  font-size: 32px;
+  color: #00285a; /* Azul Ford */
+  cursor: pointer;
+  z-index: 997;
+}
+
+/* Container Principal da Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px; /* Escondido por padrão */
+  width: 260px;
+  height: 100vh;
+  /* Azul base da imagem (um pouco transparente para dar o efeito de vidro) */
+  background: rgba(45, 84, 133, 0.9); 
+  box-shadow: 4px 0 15px rgba(0,0,0,0.3);
+  transition: left 0.3s ease-in-out;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.open {
+  left: 0; /* Desliza para a tela */
+}
+
+/* --- Cabeçalho do Menu (Faixa azul escura) --- */
+.sidebar-header {
+  display: flex;
+  align-items: center; /* Alinha hambúrguer e logo na mesma linha vertical */
+
+  padding: 0 20px;
+  height: 70px;
+}
+
+/* Botão de fechar (Dentro do menu, branco) */
+.menu-btn-close {
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+  margin-right: 25px; /* Empurra a logo um pouco para a direita */
+  margin-top: -5px; /* Ajuste fino de altura */
+}
+
+/* Logo da Ford no menu */
+.fordlogo {
+  width: 100px; /* Tamanho proporcional à imagem */
+  height: auto;
+}
+
+/* --- Links de Navegação --- */
+.nav-links {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Espaço entre os links */
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 25px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-family: Arial, sans-serif;
+  font-weight: 600; /* Texto um pouco mais gordinho */
+  transition: background 0.2s;
+}
+
+.menu-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left: 4px solid white;
+  padding-left: 21px; /* Compensa a borda */
+}
+
+.menu-link .icon {
+  margin-right: 15px;
+  font-size: 20px;
+}

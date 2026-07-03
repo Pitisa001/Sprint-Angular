@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+
+
+  background-size: cover;
+  background-position: center;
+
+}
+
+header {
+
+  height: 50px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 30px;
+
+  background: darkblue;
+
+  color: white;
+}
+
+header button {
+  position: absolute;
+
+  right: 10px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  background: #003478;
+
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+header button:hover {
+  background: #0050b3;
+  transform: scale(1.05);
+}
+
+header button:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 2px 5px rgba(0, 52, 120, 0.4);
+}
+
+main {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  height: calc(100vh - 70px);
+}
+
+
+.fundo-com-imagem {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  height: 80%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+
+.fundo-com-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+}
+
+.card {
+
+  width: 500px;
+
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card h1 {
+
+  color: #003478;
+  margin-bottom: 15px;
+}
+
+.dashboard-btn {
+
+  margin-top: 25px;
+
+  background: #003478;
+
+  color: white;
+
+  padding: 15px 30px;
+
+  text-decoration: none;
+
+  border-radius: 10px;
+
+  transition: all 0.3s ease;
+}
+
+.dashboard-btn:hover {
+  background: #0050b3;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 15px rgba(0, 52, 120, 0.4);
+}
+
+.dashboard-btn:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 2px 5px rgba(0, 52, 120, 0.4);
+}
+
+
+
+.menu-btn {
+
+  position: absolute;
+
+  left: 25px;
+
+  color: white;
+
+  font-size: 35px;
+
+  cursor: pointer;
+
+  z-index: 1000;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 998;
+}
+
+
+.menu-btn-open {
+  position: fixed;
+  top: 0;
+  left: 20px;
+  font-size: 32px;
+  color: #ffffff; 
+  cursor: pointer;
+  z-index: 997;
+}
+
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px; 
+  width: 260px;
+  height: 100vh;
+  background: rgba(45, 84, 133, 0.9); 
+  box-shadow: 4px 0 15px rgba(0,0,0,0.3);
+  transition: left 0.3s ease-in-out;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.open {
+  left: 0; 
+}
+
+
+.sidebar-header {
+  display: flex;
+  align-items: center; 
+
+  padding: 0 20px;
+  height: 70px;
+}
+
+
+.menu-btn-close {
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+  margin-right: 25px; 
+  margin-top: -5px; 
+}
+
+
+.fordlogo {
+  width: 100px; 
+  height: auto;
+}
+
+
+.nav-links {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 25px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-family: Arial, sans-serif;
+  font-weight: 600; 
+  transition: background 0.2s;
+}
+
+.menu-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left: 4px solid white;
+  padding-left: 21px; 
+}
+
+.menu-link .icon {
+  margin-right: 15px;
+  font-size: 20px;
+}

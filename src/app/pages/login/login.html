@@ -1,0 +1,47 @@
+<div class="container">
+
+  
+  <div class="image-side">
+    <img src="ranger.png" alt="Ford Ranger">
+  </div>
+
+  
+  <div class="login-side">
+
+    <div class="login-box">
+
+      <img src="ford.png" alt="Ford" class="logo">
+
+      <h1>Boas-Vindas</h1>
+
+      <p>Faça login para continuar</p>
+
+      <form (ngSubmit)="login()">
+
+        <div class="input-group">
+          <label>Usuário</label>
+
+          <input type="text" [(ngModel)]="nome" name="nome" placeholder="Digite seu usuário">
+        </div>
+
+        <div class="input-group">
+          <label>Senha</label>
+
+          <input type="password" [(ngModel)]="senha" name="senha" placeholder="Digite sua senha">
+        </div>
+
+        <button type="submit">
+          Entrar
+        </button>
+
+      </form>
+
+      <p class="erro">
+        {{ mensagem }}
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
